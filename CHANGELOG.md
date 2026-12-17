@@ -1,5 +1,11 @@
 # winston-firehose
 
+## 4.0.6
+
+### Patch Changes
+
+- 406e307: Update the AWS SDK and dev toolchain, and clear dev-only security alerts. Runtime dependency ranges are unchanged; the built `dist` differs from 4.0.5 only in the bundler's CommonJS interop helper.
+
 ## 4.0.5
 
 ### Patch Changes
